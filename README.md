@@ -1,5 +1,7 @@
 # Django POS System
 
+**English** · [Português](README.pt-BR.md)
+
 A point-of-sale and inventory system for small computer stores, built with Django. It was designed around a simple, fast checkout flow: find the product, register the sale, and keep stock and revenue up to date automatically.
 
 ## Features
